@@ -2,11 +2,33 @@
 
 **Associate Platform Engineer** · Cloud infrastructure · Disaster recovery · Automation
 
-[Portfolio](https://jamiechristian22.github.io/) · [LinkedIn](https://www.linkedin.com/in/jamiechristian2/) · [Recruiter guide](https://github.com/JamieChristian22/JamieChristian22/blob/main/RECRUITER_START_HERE.md) · [All repositories](https://github.com/JamieChristian22?tab=repositories)
+[Portfolio](https://jamiechristian22.github.io/) · [LinkedIn](https://www.linkedin.com/in/jamiechristian2/) · [Credentials](https://github.com/JamieChristian22/JamieChristian22/blob/main/CREDENTIALS.md) · [Recruiter guide](https://github.com/JamieChristian22/JamieChristian22/blob/main/RECRUITER_START_HERE.md) · [All repositories](https://github.com/JamieChristian22?tab=repositories)
 
-I build cloud infrastructure labs and write runbooks for troubleshooting and recovery. After a fix, I ask one more question. **Can the user complete the task that failed?**
+I moved from insurance and business operations into platform engineering. I write runbooks for troubleshooting and recovery, and I use the same question to check every fix. **Can the user complete the task that failed?**
 
 In my [Python troubleshooting lab](https://github.com/JamieChristian22/cloud-infrastructure-troubleshooting-lab), the readiness check returned `200 OK` while the API returned `500`. I replayed four failure scenarios locally. In all four, the API returned `200` after recovery. [See the results side by side](https://github.com/JamieChristian22/cloud-infrastructure-troubleshooting-lab/blob/main/evidence/incident-replay.md).
+
+## Skills and credentials
+
+Each skill area links to a project. The last column links to my Coursera certificates and specializations.
+
+| Project area | Skills and tools | Selected credentials |
+| --- | --- | --- |
+| [Cloud & DevOps](https://github.com/JamieChristian22/cloud-platform-engineering-lab) | AWS, Azure, Google Cloud, Terraform, Docker, Kubernetes, GitHub Actions | [AWS Cloud Solutions Architect](https://www.coursera.org/account/accomplishments/specialization/ZI0RMXN258K9) · [Microsoft Cloud Support Associate](https://www.coursera.org/account/accomplishments/specialization/NLF49Q9ANJAS) |
+| [IT operations](https://github.com/JamieChristian22/enterprise-it-support-and-systems-operations) | Linux, Windows, Active Directory, PowerShell, Bash, network diagnostics and recovery runbooks | [Google IT Support](https://www.coursera.org/account/accomplishments/specialization/BB4C28E9F3BX) · [Microsoft IT Support Specialist](https://www.coursera.org/account/accomplishments/specialization/933KZHNGXFLV) |
+| [Cybersecurity](https://github.com/JamieChristian22/cybersecurity-analyst-portfolio/blob/main/docs/CASEBOOK.md) | Identity and access management, log analysis, incident response and risk assessment | [Google Cloud Cybersecurity](https://www.coursera.org/account/accomplishments/specialization/PC7CRCC98SDC) · [Google Cybersecurity](https://www.coursera.org/account/accomplishments/specialization/JE4K1M8E47MF) |
+| [Data engineering](https://github.com/JamieChristian22/data-engineering-portfolio) | Python, SQL, dbt, Snowflake, data modeling and pipeline tests | [IBM Data Engineering](https://www.coursera.org/account/accomplishments/specialization/H0X5SKVGTPRK) · [Snowflake Data Engineering](https://www.coursera.org/account/accomplishments/specialization/X9FCQ9TPL62F) |
+| [Data science](https://github.com/JamieChristian22/data-science-portfolio) | R, Python, exploratory analysis, classification and forecasting | [IBM Data Science](https://www.coursera.org/account/accomplishments/specialization/PCT489JYDTSG) · [Google Advanced Data Analytics](https://www.coursera.org/account/accomplishments/specialization/03M2U54TV8EO) |
+| [Business intelligence](https://github.com/JamieChristian22/business-intelligence-portfolio/blob/main/docs/BI_VALIDATION.md) | Power BI, Tableau, Excel, dashboards and KPI validation | [Microsoft Power BI Data Analyst](https://www.coursera.org/account/accomplishments/specialization/AR1IVCEK4DBC) · [Google Business Intelligence](https://www.coursera.org/account/accomplishments/specialization/FMLLXFR6LMMT) |
+| [Business & systems analysis](https://github.com/JamieChristian22/system-analyst-portfolio) | Requirements, process mapping, API integrations, data mapping and user acceptance testing | [Microsoft Business Analyst](https://www.coursera.org/account/accomplishments/specialization/42DLXG7HN3WG) · [IBM Systems Analyst](https://www.coursera.org/account/accomplishments/specialization/Q1LEDKT6EUV6) |
+| [Product & AI](https://github.com/JamieChristian22/AI-Product-Manager-Portfolio-) | User research, prototyping, product roadmaps, AI use cases and experimentation | [IBM AI Product Manager](https://www.coursera.org/account/accomplishments/specialization/5HHT6O0PAR1S) · [Google UX Design](https://www.coursera.org/account/accomplishments/specialization/399BPUB9RT5N) |
+| [Project delivery & leadership](https://github.com/JamieChristian22/management-leadership-portfolio) | Agile, Scrum, Jira, sprint planning, risk tracking and stakeholder communication | [Google Project Management](https://www.coursera.org/account/accomplishments/specialization/RMI5FC2JLNQG) · [Google People Management Essentials](https://www.coursera.org/account/accomplishments/specialization/OFTHHI7N81ZY) |
+| [Sales & marketing](https://github.com/JamieChristian22/marketing-analytics-portfolio) | Salesforce CRM, lead management, funnel analysis and campaign performance | [Salesforce Sales Operations](https://www.coursera.org/account/accomplishments/specialization/R8YAKUFKNMZF) · [Meta Marketing Analytics](https://www.coursera.org/account/accomplishments/specialization/64C0VEGPIEF1) |
+| [Finance & operations](https://github.com/JamieChristian22/financial-analyst-portfolio) | Budgeting, forecasting, variance analysis and financial modeling | [Business and Financial Modeling](https://www.coursera.org/account/accomplishments/specialization/V7U42RXRZ6LL) |
+
+**[Browse 50 programs by field](https://github.com/JamieChristian22/JamieChristian22/blob/main/CREDENTIALS.md)** · [Exam preparation](https://github.com/JamieChristian22/JamieChristian22/blob/main/CREDENTIALS.md#exam-preparation) · [Full LinkedIn credential list](https://www.linkedin.com/in/jamiechristian2/details/certifications/)
+
+**Education** · B.S. in Entrepreneurial Management, *cum laude*, Virginia Union University
 
 ## Featured engineering projects
 
@@ -20,14 +42,6 @@ I use these independent labs and design studies to explore how systems fail and 
 | [Disaster recovery planning](https://github.com/JamieChristian22/multi-cloud-engineer-portfolio/tree/main/05-disaster-recovery-platform) | A design study covering backups, replication, and failover across AWS, Azure, and Google Cloud. It outlines how to plan for downtime and potential data loss. |
 
 [Read my notes on AWS subnet isolation](https://jamiechristian22.github.io/notes/aws-vpc-terraform/) · [Explore the platform engineering lab](https://github.com/JamieChristian22/cloud-platform-engineering-lab)
-
-## Background
-
-My background in business operations shapes how I write runbooks. I want the next person on call to know who is affected, what to check, and when to escalate.
-
-- **Tools I use in my labs** · Terraform, Python, Bash, PowerShell, Linux, Docker, Kubernetes, and GitHub Actions
-- **Education** · B.S. in Entrepreneurial Management, *cum laude*, Virginia Union University
-- **Selected certificates** · Google Cloud Cybersecurity, Google IT Support, and Microsoft IT Support Specialist
 
 ## Explore the portfolio
 
