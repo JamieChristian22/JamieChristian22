@@ -43,6 +43,20 @@ I use these independent labs and design studies to explore how systems fail and 
 
 [Read my notes on AWS subnet isolation](https://jamiechristian22.github.io/notes/aws-vpc-terraform/) · [Explore the platform engineering lab](https://github.com/JamieChristian22/cloud-platform-engineering-lab)
 
+## 📘 Published Author
+
+**From Policies to Platforms**
+
+I wrote this book to help nontechnical professionals transition into cloud and platform engineering, drawing from my own journey from licensed insurance agent to Associate Platform Engineer.
+
+- 90-day multi-cloud learning roadmap
+- Hands-on engineering labs
+- GitHub portfolio development
+- Technical interview preparation
+- Reusable engineering documentation templates
+
+[Explore the book — $9.99](https://jamiechris.gumroad.com/l/imnzcf) · [Free companion practice kit](https://github.com/JamieChristian22/JamieChristian22/blob/f6c2a43750442a149d9c2cc405bdb6585454b3ad/books/from-policies-to-platforms/Practice_Kit.zip)
+
 ## Explore the portfolio
 
 <details>
