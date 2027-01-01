@@ -55,7 +55,7 @@ I wrote this book to help nontechnical professionals transition into cloud and p
 - Technical interview preparation
 - Reusable engineering documentation templates
 
-[Explore the book — $9.99](https://jamiechris.gumroad.com/l/imnzcf) · [Free companion practice kit](https://github.com/JamieChristian22/JamieChristian22/blob/f6c2a43750442a149d9c2cc405bdb6585454b3ad/books/from-policies-to-platforms/Practice_Kit.zip)
+[Read the free 6-page preview (PDF)](https://jamiechristian22.github.io/books/from-policies-to-platforms-preview.pdf) · [Explore the book — $9.99](https://jamiechris.gumroad.com/l/imnzcf) · [Free companion practice kit](https://github.com/JamieChristian22/JamieChristian22/blob/f6c2a43750442a149d9c2cc405bdb6585454b3ad/books/from-policies-to-platforms/Practice_Kit.zip)
 
 ## Explore the portfolio
 
